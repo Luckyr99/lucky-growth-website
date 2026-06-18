@@ -669,51 +669,18 @@
     }
 
     /* ── TESTIMONIALS ─────────────────────────────────────── */
-    .testi-featured {
-      display: flex;
-      gap: 36px;
-      align-items: flex-start;
-      border: 1px solid var(--border-gold);
-      border-radius: var(--radius);
-      padding: 40px;
-      background: var(--cream);
-      margin-bottom: 20px;
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-    .testi-featured:hover {
-      box-shadow: 0 12px 32px rgba(0,0,0,0.07);
-    }
     .testi-avatar {
-      width: 80px;
-      height: 80px;
+      width: 52px;
+      height: 52px;
       border-radius: 50%;
       object-fit: cover;
-      flex-shrink: 0;
+      margin-bottom: 14px;
       border: 2px solid var(--border-gold);
+      display: block;
     }
-    .testi-featured-body { flex: 1; }
-    .testi-featured-footer {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-top: 20px;
-      flex-wrap: wrap;
-    }
-    .testi-person-name { font-size: 0.875rem; font-weight: 600; color: var(--ink); }
-    .testi-person-role { font-size: 0.75rem; color: var(--ink3); margin-top: 2px; }
-    .testi-linkedin {
-      font-size: 0.78rem;
-      color: var(--gold-dk);
-      text-decoration: none;
-      border: 1px solid var(--border-gold);
-      padding: 5px 14px;
-      border-radius: 50px;
-      transition: background 0.2s;
-    }
-    .testi-linkedin:hover { background: var(--gold-bg); }
     .testi-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 20px;
     }
     .testi-card {
@@ -985,7 +952,6 @@
       .proc-grid { grid-template-columns: repeat(2, 1fr); }
       .proc-step:nth-child(2) { border-right: none; }
       .proc-step:nth-child(1), .proc-step:nth-child(2) { border-bottom: 1px solid var(--border); }
-      .testi-featured { flex-direction: column; gap: 20px; padding: 28px 24px; }
       .testi-grid { grid-template-columns: 1fr; }
       .who-grid { grid-template-columns: 1fr; }
       .case-inner { grid-template-columns: 1fr; gap: 40px; }
@@ -1362,23 +1328,6 @@
       <h2 class="section-h">What clients say</h2>
       <p class="section-p">50+ happy clients across SaaS, agencies, and B2B services.</p>
     </div>
-    <!-- Featured: Oleg Pevzner, Founder at Skymatic -->
-    <div class="testi-featured fade-in">
-      <img class="testi-avatar" src="oleg-pevzner.jpg" alt="Oleg Pevzner — Founder at Skymatic" />
-      <div class="testi-featured-body">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"Luckish was great to work with. Very responsive, hard working, and had a very profound understanding of the task. Recommend him to others as well."</p>
-        <div class="testi-featured-footer">
-          <div>
-            <div class="testi-person-name">Oleg Pevzner</div>
-            <div class="testi-person-role">Founder at Skymatic</div>
-          </div>
-          <span class="sol-tag">B2B GTM Engineering &amp; Lead List Building</span>
-          <a href="https://www.linkedin.com/in/olegpevzner/" target="_blank" rel="noopener" class="testi-linkedin">LinkedIn →</a>
-        </div>
-      </div>
-    </div>
-
     <div class="testi-grid">
       <div class="testi-card fade-in">
         <div class="testi-stars">★★★★★</div>
@@ -1400,6 +1349,14 @@
         <div class="testi-rule"></div>
         <div class="testi-stat">30% Revenue from Email</div>
         <div class="testi-name">Founder · B2B Services Company</div>
+      </div>
+      <div class="testi-card fade-in">
+        <img class="testi-avatar" src="oleg-pevzner.png" alt="Oleg Pevzner" />
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Luckish was great to work with. Very responsive, hard working, and had a very profound understanding of the task. Recommend him to others as well."</p>
+        <div class="testi-rule"></div>
+        <div class="testi-stat">B2B GTM Engineering</div>
+        <div class="testi-name">Oleg Pevzner · Founder, Skymatic</div>
       </div>
     </div>
   </div>
