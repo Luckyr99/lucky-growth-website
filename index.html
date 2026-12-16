@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lucky — AI Automation & GTM Engineering</title>
+  <meta name="description" content="Luckish builds AI-powered outbound systems and GTM automation for B2B companies. I create, personalize, and manage your revenue engine — book a free strategy call." />
+  <title>Luckish — AI Automation & GTM Engineering</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -341,7 +342,7 @@
     /* STATS ROW */
     .stats-row {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 1px;
       background: var(--border);
       border: 1px solid var(--border);
@@ -669,15 +670,6 @@
     }
 
     /* ── TESTIMONIALS ─────────────────────────────────────── */
-    .testi-avatar {
-      width: 52px;
-      height: 52px;
-      border-radius: 50%;
-      object-fit: cover;
-      margin-bottom: 14px;
-      border: 2px solid var(--border-gold);
-      display: block;
-    }
     .testi-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -715,6 +707,45 @@
       font-size: 0.78rem;
       color: var(--ink3);
       font-weight: 400;
+    }
+    .testi-person {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .testi-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 2px solid var(--border-gold);
+    }
+    .testi-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .testi-tag {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--gold-dk);
+      background: var(--gold-bg);
+      border: 1px solid var(--border-gold);
+      border-radius: 50px;
+      padding: 3px 10px;
+    }
+    .testi-screenshot-row {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 680px) {
+      .testi-screenshot-row { grid-template-columns: 1fr; }
     }
 
     /* ── WHO WE HELP ──────────────────────────────────────── */
@@ -940,7 +971,7 @@
     /* ── RESPONSIVE ───────────────────────────────────────── */
     @media (max-width: 960px) {
       .hero-grid { grid-template-columns: 1fr; gap: 48px; }
-      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .stats-row { grid-template-columns: repeat(3, 1fr); }
       .ps-col-heads { display: none; }
       .ps-row { grid-template-columns: 1fr; border-bottom: 1px solid var(--border); }
       .ps-prob { padding: 32px 0 20px; }
@@ -961,7 +992,7 @@
       .hamburger { display: flex; }
     }
     @media (max-width: 600px) {
-      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .stats-row { grid-template-columns: repeat(3, 1fr); }
       .proc-grid { grid-template-columns: 1fr; }
       .proc-step { border-right: none; border-bottom: 1px solid var(--border); }
       .proc-step:last-child { border-bottom: none; }
@@ -973,6 +1004,46 @@
       .cta-actions-col .btn-primary,
       .cta-actions-col .btn-ghost { text-align: center; }
     }
+
+    /* ── GTM BRAIN ────────────────────────────────────────── */
+    .brain-stack { display: grid; gap: 0; max-width: 920px; margin: 0 auto; }
+    .brain-band {
+      background: var(--cream3);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px 22px;
+    }
+    .brain-band.loop { background: var(--gold-bg); border-color: var(--border-gold); }
+    .brain-lab { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .brain-chip {
+      font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+      background: var(--maroon); color: #fff; padding: 5px 11px; border-radius: 6px;
+    }
+    .brain-what { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-dk); }
+    .brain-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .brain-row.two { grid-template-columns: 1.4fr 1fr; }
+    .brain-row.three { grid-template-columns: repeat(3, 1fr); }
+    .brain-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 13px 15px;
+    }
+    .brain-card b { display: block; font-size: 14.5px; font-weight: 600; color: var(--ink); }
+    .brain-card span { display: block; font-size: 13px; color: var(--ink2); line-height: 1.45; margin-top: 3px; }
+    .brain-card.step { border-radius: 999px; text-align: center; padding: 11px 12px; }
+    .brain-card.step b { font-size: 13.5px; }
+    .brain-arrow {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      height: 44px; font-size: 12px; color: var(--ink3); letter-spacing: .03em;
+    }
+    .brain-arrow::before { content: '↓'; font-size: 16px; color: var(--gold-dk); }
+    .brain-arrow.up::before { content: '↑'; }
+    @media (max-width: 760px) {
+      .brain-row, .brain-row.two, .brain-row.three { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 420px) {
+      .brain-row.two { grid-template-columns: 1fr; }
+      .brain-band { padding: 16px 14px 16px; }
+      .brain-card { padding: 11px 12px; }
+    }
   </style>
 </head>
 <body>
@@ -982,7 +1053,7 @@
   <div class="wrap">
     <div class="nav-row">
       <a href="#" class="nav-logo">
-        Lucky <span class="logo-dot"></span>
+        Luckish <span class="logo-dot"></span>
       </a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
@@ -1027,7 +1098,6 @@
           <p class="hero-sub fade-in">I <strong>create</strong>, <strong>personalize</strong>, and <strong>manage</strong> both your inbound and outbound revenue engine so you focus on closing deals, not building static systems.</p>
           <div class="hero-actions fade-in">
             <a href="https://calendly.com/luckyrangra99" target="_blank" rel="noopener" class="btn-primary">Book a strategy call →</a>
-            <a href="#case-studies" class="btn-ghost">View case studies</a>
           </div>
         </div>
         <!-- RIGHT: Tool logos -->
@@ -1045,6 +1115,10 @@
             <div class="tool-card">
               <img class="tool-logo" src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6778506d788ebf16fef48551_Clay%20primary%20logo.png" alt="Clay" />
               <span class="tool-name">Clay</span>
+            </div>
+            <div class="tool-card">
+              <img class="tool-logo" src="codex-logo.png" alt="Codex" style="width:52px;height:52px;object-fit:cover;border-radius:12px;" />
+              <span class="tool-name">Codex</span>
             </div>
             <div class="tool-card">
               <img class="tool-logo" src="https://cdn.prod.website-files.com/6204a703ff61516512c04f55/6462250d368a9e5c6eea28cc_smartlead-logo-main-1.webp" alt="Smartlead" style="width:110px;height:auto;object-fit:contain;" />
@@ -1076,12 +1150,71 @@
           <div class="stat-lbl">Outbound Sequences Built</div>
         </div>
         <div class="stat-box">
-          <div class="stat-n">45<span>%</span></div>
-          <div class="stat-lbl">Avg Open Rate Increase</div>
-        </div>
-        <div class="stat-box">
           <div class="stat-n">8<span>+</span></div>
           <div class="stat-lbl">Years Experience</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="wrap">
+    <div class="section-hdr center">
+      <div class="section-eyebrow">Testimonials</div>
+      <h2 class="section-h">What clients say</h2>
+      <p class="section-p">10+ happy clients across SaaS, agencies, and B2B services.</p>
+    </div>
+    <div class="testi-screenshot-row">
+      <div class="testi-card fade-in">
+        <div class="testi-tags">
+          <span class="testi-tag">Claude Code</span>
+          <span class="testi-tag">Codex</span>
+          <span class="testi-tag">List Building</span>
+        </div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Luckish was great to work with. Very responsive, hard working, and had a very profound understanding of the task. Recommend him to others as well."</p>
+        <div class="testi-rule"></div>
+        <div class="testi-person">
+          <img class="testi-avatar" src="oleg-pevzner.png" alt="Oleg Pevzner" />
+          <div>
+            <div class="testi-stat">Oleg Pevzner</div>
+            <div class="testi-name">Founder · Skymatic</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="testi-tags">
+          <span class="testi-tag">n8n</span>
+          <span class="testi-tag">Clay</span>
+        </div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Luckish has been a huge asset in managing our Clay and n8n workflows — he is technical, reliable, and consistently finds smart ways to make our systems run better. He has helped us move faster, clean up complex processes, and build automations that actually make a meaningful impact on the business."</p>
+        <div class="testi-rule"></div>
+        <div class="testi-person">
+          <img class="testi-avatar" src="data:image/jpeg;base64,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" alt="Joel Graber" />
+          <div>
+            <div class="testi-stat">Joel Graber</div>
+            <div class="testi-name">CEO &amp; Founder · Modern Outbound</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="testi-tags">
+          <span class="testi-tag">Clay</span>
+        </div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Luckish delivered good work on our Clay workbook proposal. His communication was clear and did what we asked for. I enjoyed working with Luckish!"</p>
+        <div class="testi-rule"></div>
+        <div class="testi-person">
+          <div style="width:52px;height:52px;border-radius:50%;background:var(--gold-bg2);border:2px solid var(--border-gold);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">👤</div>
+          <div>
+            <div class="testi-stat">Donny Gool</div>
+            <div class="testi-name">Upwork Client</div>
+          </div>
         </div>
       </div>
     </div>
@@ -1252,6 +1385,61 @@
 
 <div class="rule"></div>
 
+<!-- GTM BRAIN -->
+<section id="brain">
+  <div class="wrap">
+    <div class="section-hdr center">
+      <div class="section-eyebrow">How the system learns</div>
+      <h2 class="section-h">Every campaign makes<br /><em>the next one smarter</em></h2>
+      <p class="section-p">Every result is checked before it counts. What worked becomes a new playbook, so every client gets the benefit.</p>
+    </div>
+    <div class="brain-stack fade-in">
+      <div class="brain-band">
+        <div class="brain-lab"><span class="brain-chip">Shared brain</span><span class="brain-what">How work is done</span></div>
+        <div class="brain-row">
+          <div class="brain-card"><b>Playbooks</b><span>proven ways to work</span></div>
+          <div class="brain-card"><b>Auto-checks</b><span>catch mistakes before delivery</span></div>
+          <div class="brain-card"><b>Guardrails</b><span>spend limits, quality bar</span></div>
+          <div class="brain-card"><b>Lessons</b><span>what won, what flopped</span></div>
+        </div>
+      </div>
+      <div class="brain-arrow">used for every client</div>
+      <div class="brain-band">
+        <div class="brain-lab"><span class="brain-chip">Client brain</span><span class="brain-what">One per client</span></div>
+        <div class="brain-row two">
+          <div class="brain-card"><b>Client knowledge</b><span>who buys, why now, their pains, proof that lands, brand voice</span></div>
+          <div class="brain-card"><b>Client campaigns</b><span>sends, replies and positive replies, tracked</span></div>
+        </div>
+      </div>
+      <div class="brain-arrow">every list, number and email</div>
+      <div class="brain-band">
+        <div class="brain-lab"><span class="brain-chip">Quality checks</span><span class="brain-what">Every output tested before it ships</span></div>
+        <div class="brain-row three">
+          <div class="brain-card"><b>Lists</b><span>real people only</span></div>
+          <div class="brain-card"><b>Numbers</b><span>every stat sourced</span></div>
+          <div class="brain-card"><b>Budget</b><span>spend tracked</span></div>
+          <div class="brain-card"><b>Copy</b><span>independent review</span></div>
+          <div class="brain-card"><b>Changes</b><span>new vs old, tested</span></div>
+          <div class="brain-card"><b>The checks</b><span>checked too</span></div>
+        </div>
+      </div>
+      <div class="brain-arrow">only checked results count</div>
+      <div class="brain-band loop">
+        <div class="brain-lab"><span class="brain-chip">Self-improving loop</span><span class="brain-what">Results become playbooks</span></div>
+        <div class="brain-row">
+          <div class="brain-card step"><b>Review results</b></div>
+          <div class="brain-card step"><b>Save the wins</b></div>
+          <div class="brain-card step"><b>Spot patterns</b></div>
+          <div class="brain-card step"><b>New playbook</b></div>
+        </div>
+      </div>
+      <div class="brain-arrow up">new playbooks go back into the shared brain</div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
 <!-- PROCESS -->
 <section id="process">
   <div class="wrap">
@@ -1264,7 +1452,7 @@
       <div class="proc-step">
         <div class="proc-n">01</div>
         <h3>Audit &amp; Strategy</h3>
-        <p>Deep-dive into your current GTM motion, ICP, messaging, and tech stack. We build a custom roadmap tailored to your specific situation.</p>
+        <p>Deep-dive into your current GTM motion, ICP, messaging, and tech stack. I build a custom roadmap tailored to your specific situation.</p>
       </div>
       <div class="proc-step">
         <div class="proc-n">02</div>
@@ -1287,83 +1475,6 @@
 
 <div class="rule"></div>
 
-<!-- CASE STUDY -->
-<section class="case-section" id="case-studies">
-  <div class="wrap">
-    <div class="case-inner">
-      <div>
-        <div class="section-eyebrow fade-in">Case Study</div>
-        <h2 class="section-h fade-in">Real results,<br /><em>real revenue</em></h2>
-        <p class="section-p fade-in" style="color:rgba(255,254,252,0.5);max-width:380px;">50+ clients globally. We build compounding outbound systems that generate consistent, predictable pipeline — without adding headcount.</p>
-      </div>
-      <div class="case-quote-block fade-in">
-        <span class="case-q-mark">"</span>
-        <p class="case-quote">Within 6 months, we went from struggling with low engagement to generating consistent, predictable revenue — entirely through the automated systems Lucky Growth built for us.</p>
-        <div class="results-row">
-          <div class="result-item">
-            <span class="result-label">Revenue increase</span>
-            <span class="result-val">3×</span>
-          </div>
-          <div class="result-item">
-            <span class="result-label">Open rate improvement</span>
-            <span class="result-val">+65%</span>
-          </div>
-          <div class="result-item">
-            <span class="result-label">Conversion boost</span>
-            <span class="result-val">+40%</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="rule"></div>
-
-<!-- TESTIMONIALS -->
-<section>
-  <div class="wrap">
-    <div class="section-hdr center">
-      <div class="section-eyebrow">Testimonials</div>
-      <h2 class="section-h">What clients say</h2>
-      <p class="section-p">50+ happy clients across SaaS, agencies, and B2B services.</p>
-    </div>
-    <div class="testi-grid">
-      <div class="testi-card fade-in">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"Lucky completely transformed our cold email program. The AI personalization is next-level — prospects actually respond because the messages feel genuinely relevant to them."</p>
-        <div class="testi-rule"></div>
-        <div class="testi-stat">+45% Open Rate</div>
-        <div class="testi-name">Head of Growth · Series A SaaS</div>
-      </div>
-      <div class="testi-card fade-in">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"We were skeptical about AI outbound, but the results speak for themselves. Our conversion rate jumped 60% within the first 8 weeks. The system just keeps learning."</p>
-        <div class="testi-rule"></div>
-        <div class="testi-stat">+60% Conversions</div>
-        <div class="testi-name">VP Sales · B2B Agency, 50+ employees</div>
-      </div>
-      <div class="testi-card fade-in">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"Email now generates 30% of our monthly revenue and we barely touch it. Lucky built an engine that runs itself. Best GTM investment we've ever made."</p>
-        <div class="testi-rule"></div>
-        <div class="testi-stat">30% Revenue from Email</div>
-        <div class="testi-name">Founder · B2B Services Company</div>
-      </div>
-      <div class="testi-card fade-in">
-        <img class="testi-avatar" src="oleg-pevzner.png" alt="Oleg Pevzner" />
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"Luckish was great to work with. Very responsive, hard working, and had a very profound understanding of the task. Recommend him to others as well."</p>
-        <div class="testi-rule"></div>
-        <div class="testi-stat">B2B GTM Engineering</div>
-        <div class="testi-name">Oleg Pevzner · Founder, Skymatic</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="rule"></div>
-
 <!-- CTA -->
 <section class="cta-section" id="contact">
   <div class="wrap">
@@ -1371,7 +1482,7 @@
       <div class="cta-top">
         <div>
           <h2 class="cta-h">Ready to scale<br />your <em>outbound?</em></h2>
-          <p class="cta-sub-p">Book a no-obligation strategy call. We'll audit your current setup and build a custom AI automation roadmap together.</p>
+          <p class="cta-sub-p">Book a no-obligation strategy call. I'll audit your current setup and build a custom AI automation roadmap together.</p>
         </div>
         <div class="cta-actions-col">
           <a href="https://calendly.com/luckyrangra99" target="_blank" rel="noopener" class="btn-primary">Book on Calendly →</a>
@@ -1404,7 +1515,7 @@
 <footer>
   <div class="wrap">
     <div class="footer-row">
-      <a href="#" class="footer-logo">Lucky Growth</a>
+      <a href="#" class="footer-logo">Luckish</a>
       <ul class="footer-nav">
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
@@ -1417,7 +1528,7 @@
       </div>
     </div>
     <div class="footer-copy">
-      <p>© 2025 Lucky Growth. All rights reserved.</p>
+      <p>© 2025 Luckish. All rights reserved.</p>
       <p>AI Automation &amp; GTM Engineering</p>
     </div>
   </div>
@@ -1451,8 +1562,8 @@
     observer.observe(el);
   });
 
-  // Trigger hero animations on load
-  window.addEventListener('load', () => {
+  // Trigger hero animations as soon as DOM is ready — don't wait for CDN images/fonts
+  document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.hero .fade-in').forEach((el, i) => {
       setTimeout(() => el.classList.add('visible'), 100 + i * 100);
     });
