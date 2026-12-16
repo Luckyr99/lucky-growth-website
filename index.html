@@ -1006,46 +1006,8 @@
     }
 
     /* ── GTM BRAIN ────────────────────────────────────────── */
-    .brain-gif { max-width: 560px; margin: 0 auto 40px; }
+    .brain-gif { width: min(100%, calc(100vh - 150px)); margin: 0 auto; scroll-margin-top: 100px; }
     .brain-gif img { width: 100%; height: auto; display: block; border-radius: 18px; border: 1px solid var(--border); }
-    .brain-stack { display: grid; gap: 0; max-width: 920px; margin: 0 auto; }
-    .brain-band {
-      background: var(--cream3);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 20px 22px 22px;
-    }
-    .brain-band.loop { background: var(--gold-bg); border-color: var(--border-gold); }
-    .brain-lab { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
-    .brain-chip {
-      font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
-      background: var(--maroon); color: #fff; padding: 5px 11px; border-radius: 6px;
-    }
-    .brain-what { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-dk); }
-    .brain-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-    .brain-row.two { grid-template-columns: 1.4fr 1fr; }
-    .brain-row.three { grid-template-columns: repeat(3, 1fr); }
-    .brain-card {
-      background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 13px 15px;
-    }
-    .brain-card b { display: block; font-size: 14.5px; font-weight: 600; color: var(--ink); }
-    .brain-card span { display: block; font-size: 13px; color: var(--ink2); line-height: 1.45; margin-top: 3px; }
-    .brain-card.step { border-radius: 999px; text-align: center; padding: 11px 12px; }
-    .brain-card.step b { font-size: 13.5px; }
-    .brain-arrow {
-      display: flex; align-items: center; justify-content: center; gap: 8px;
-      height: 44px; font-size: 12px; color: var(--ink3); letter-spacing: .03em;
-    }
-    .brain-arrow::before { content: '↓'; font-size: 16px; color: var(--gold-dk); }
-    .brain-arrow.up::before { content: '↑'; }
-    @media (max-width: 760px) {
-      .brain-row, .brain-row.two, .brain-row.three { grid-template-columns: 1fr 1fr; }
-    }
-    @media (max-width: 420px) {
-      .brain-row.two { grid-template-columns: 1fr; }
-      .brain-band { padding: 16px 14px 16px; }
-      .brain-card { padding: 11px 12px; }
-    }
   </style>
 </head>
 <body>
@@ -1395,49 +1357,7 @@
       <h2 class="section-h">Every campaign makes<br /><em>the next one smarter</em></h2>
       <p class="section-p">Every result is checked before it counts. What worked becomes a new playbook, so every client gets the benefit.</p>
     </div>
-    <div class="brain-gif fade-in"><picture><source media="(max-width: 600px)" srcset="gtm-brain-loop-mobile.gif" /><img src="gtm-brain-loop.gif" alt="The GTM brain loop: campaign runs, results checked, review results, save the wins, new playbook, shared with every client" width="800" height="800" loading="lazy" /></picture></div>
-    <div class="brain-stack fade-in">
-      <div class="brain-band">
-        <div class="brain-lab"><span class="brain-chip">Shared brain</span><span class="brain-what">How work is done</span></div>
-        <div class="brain-row">
-          <div class="brain-card"><b>Playbooks</b><span>proven ways to work</span></div>
-          <div class="brain-card"><b>Auto-checks</b><span>catch mistakes before delivery</span></div>
-          <div class="brain-card"><b>Guardrails</b><span>spend limits, quality bar</span></div>
-          <div class="brain-card"><b>Lessons</b><span>what won, what flopped</span></div>
-        </div>
-      </div>
-      <div class="brain-arrow">used for every client</div>
-      <div class="brain-band">
-        <div class="brain-lab"><span class="brain-chip">Client brain</span><span class="brain-what">One per client</span></div>
-        <div class="brain-row two">
-          <div class="brain-card"><b>Client knowledge</b><span>who buys, why now, their pains, proof that lands, brand voice</span></div>
-          <div class="brain-card"><b>Client campaigns</b><span>sends, replies and positive replies, tracked</span></div>
-        </div>
-      </div>
-      <div class="brain-arrow">every list, number and email</div>
-      <div class="brain-band">
-        <div class="brain-lab"><span class="brain-chip">Quality checks</span><span class="brain-what">Every output tested before it ships</span></div>
-        <div class="brain-row three">
-          <div class="brain-card"><b>Lists</b><span>real people only</span></div>
-          <div class="brain-card"><b>Numbers</b><span>every stat sourced</span></div>
-          <div class="brain-card"><b>Budget</b><span>spend tracked</span></div>
-          <div class="brain-card"><b>Copy</b><span>independent review</span></div>
-          <div class="brain-card"><b>Changes</b><span>new vs old, tested</span></div>
-          <div class="brain-card"><b>The checks</b><span>checked too</span></div>
-        </div>
-      </div>
-      <div class="brain-arrow">only checked results count</div>
-      <div class="brain-band loop">
-        <div class="brain-lab"><span class="brain-chip">Self-improving loop</span><span class="brain-what">Results become playbooks</span></div>
-        <div class="brain-row">
-          <div class="brain-card step"><b>Review results</b></div>
-          <div class="brain-card step"><b>Save the wins</b></div>
-          <div class="brain-card step"><b>Spot patterns</b></div>
-          <div class="brain-card step"><b>New playbook</b></div>
-        </div>
-      </div>
-      <div class="brain-arrow up">new playbooks go back into the shared brain</div>
-    </div>
+    <div class="brain-gif fade-in"><picture><source media="(max-width: 600px)" srcset="gtm-brain-loop-mobile.gif" /><img src="gtm-brain-loop.gif" alt="The GTM brain loop: campaign runs, results checked, review results, save the wins, new playbook, shared with every client" width="1200" height="1200" loading="lazy" /></picture></div>
   </div>
 </section>
 
