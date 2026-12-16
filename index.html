@@ -1006,7 +1006,8 @@
     }
 
     /* ── GTM BRAIN ────────────────────────────────────────── */
-    .brain-gif { width: min(100%, calc(100vh - 150px)); margin: 0 auto; scroll-margin-top: 100px; }
+    .brain-gif { width: min(calc(100vw - 48px), calc((100vh - 110px) * 16 / 9)); margin: 0 auto; position: relative; z-index: 1; }
+    @media (max-width: 600px) { .brain-gif { width: calc(100vw - 32px); } }
     .brain-gif img { width: 100%; height: auto; display: block; border-radius: 18px; border: 1px solid var(--border); }
   </style>
 </head>
@@ -1357,8 +1358,8 @@
       <h2 class="section-h">Every campaign makes<br /><em>the next one smarter</em></h2>
       <p class="section-p">Every result is checked before it counts. What worked becomes a new playbook, so every client gets the benefit.</p>
     </div>
-    <div class="brain-gif fade-in"><picture><source media="(max-width: 600px)" srcset="gtm-brain-loop-mobile.gif" /><img src="gtm-brain-loop.gif" alt="The GTM brain loop: campaign runs, results checked, review results, save the wins, new playbook, shared with every client" width="1200" height="1200" loading="lazy" /></picture></div>
   </div>
+  <div class="brain-gif fade-in"><picture><source media="(max-width: 600px)" srcset="gtm-brain-loop-mobile.gif" /><img src="gtm-brain-loop.gif" alt="Self-improving GTM brain: shared brain, client brain, quality checks and a loop that turns checked results into new playbooks" width="1920" height="1080" loading="lazy" /></picture></div>
 </section>
 
 <div class="rule"></div>
